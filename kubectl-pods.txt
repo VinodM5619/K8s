@@ -1,0 +1,1000 @@
+ 1070  ansible-playbook -i inventory.ini -m ping all
+ 1071  ansible -i inventory.ini -m ping all
+ 1072  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@54.234.101.142'
+ 1073  ls -ltr
+ 1074  cd /home/vinod/
+ 1075  ls -ltr
+ 1076  pwd
+ 1077  ls -ltr
+ 1078  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@54.234.101.142'
+ 1079  chmod 400 /home/vinod/vinod-aws-keypair.pem
+ 1080  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@54.234.101.142'
+ 1081  ansible -i inventory.ini -m ping all
+ 1082  ls -ltr
+ 1083  pwd
+ 1084  cd Ansible_Practice/
+ 1085  pwd
+ 1086  ls
+ 1087  cd Day02/
+ 1088  ls -ltr
+ 1089  ansible -i inventory.ini -m ping all
+ 1090  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@54.234.101.142'
+ 1091  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@13.217.225.205'
+ 1092  ansible -i inventory.ini -m ping all
+ 1093  ansible -i inventory.ini all -m setup | grep ansible_python_interpreter
+ 1094  ansible -i inventory.ini all -m setup | grep python 
+ 1095  ansible -i inventory.ini -m ping all
+ 1096  ansible-playbook -i inventory.ini all
+ 1097  ansible-playbook -i inventory.ini 
+ 1098  ansible-playbook -i inventory.ini playbook.yaml
+ 1099  ansible hosts_to_add_key -m ping all --user Ubuntu -key-file ~/home/vinod/vinod-aws-keypair.pem
+ 1100  ansible hosts_to_add_key -m ping all --user Ubuntu 
+ 1101  systemctl sshd restart
+ 1102  sudo systemctl restart sshd
+ 1103  ansible hosts_to_add_key -m ping all --user Ubuntu 
+ 1104  ansible-playbook -i inventory.ini playbook.yaml
+ 1105  ssh -o 'IdentityFile /home/vinod/vinod-aws-keypair.pem' 'ubuntu@54.234.101.142'
+ 1106  ssh-copy-id
+ 1107  ssh-copy -f "-o IdentifyFile /home/vinod/vinod-aws-keypair.pem" ubuntu@54.234.101.142
+ 1108  ssh-copy-id -f "-o IdentifyFile /home/vinod/vinod-aws-keypair.pem" ubuntu@54.234.101.142
+ 1109  cd /usr/bin/
+ 1110  ssh-copy-id -f "-o IdentifyFile /home/vinod/vinod-aws-keypair.pem" ubuntu@54.234.101.142
+ 1111  ssh-keygen -t rsa
+ 1112  ssh-copy-id -f "-o IdentifyFile /home/vinod/vinod-aws-keypair.pem" ubuntu@54.234.101.142
+ 1113  cd /home/vinod/.ssh/
+ 1114  ls -ltr
+ 1115  ssh-copy-id -f "-o id_rsa ubuntu@54.234.101.142
+ 1116  ssh-copy-id -f "-o id_rsa" ubuntu@54.234.101.142
+ 1117  ssh-copy-id -f "-o id_rsa.pub" ubuntu@54.234.101.142
+ 1118  ssh-copy -f "-o id_rsa.pub" ubuntu@54.234.101.142
+ 1119  cd /home/vinod/ansi
+ 1120  cd /home/vinod/
+ 1121  cd ./Ansible_Practice/
+ 1122  cd Day02/
+ 1123  git add .
+ 1124  git commit 
+ 1125  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1126  cd /home
+ 1127  ssh-copy-id
+ 1128  clear
+ 1129  cd /home/vinod/Ansible_Practice/
+ 1130  ls
+ 1131  cd Day02/
+ 1132  ls
+ 1133  cd /home/vinod
+ 1134  ls -ltr
+ 1135  ssh-copy-id -f "-o IdentityFile vinod-aws-keypair.pem" ubuntu@54.234.101.142
+ 1136  which ansible
+ 1137  cd /usr/local/bin
+ 1138  ls -ltr
+ 1139  ansible --version
+ 1140  cd ansible 
+ 1141  cd /home/vinod/
+ 1142  ls -ltr
+ 1143  cd /usr/local/bin/
+ 1144  ls -ltr
+ 1145  ls ansible
+ 1146  cd ansibl
+ 1147  cd ansbile
+ 1148  ansible --version
+ 1149  cd ansible
+ 1150  cd /etc/
+ 1151  ls -ltr
+ 1152  ls | grep ansible
+ 1153  ansible --version
+ 1154  cd /home/vinod/.ansible/
+ 1155  ls 
+ 1156  cd ..
+ 1157  cd /home/vinod/.ansible/collections:/usr/share/ansible/collections
+ 1158  cd /home/vinod/.ansible/collections:/usr/share/ansible
+ 1159  ls
+ 1160  /usr/local/bin/ansible
+ 1161  cd /usr/local/bin/ansible
+ 1162  clear
+ 1163  ansible --version
+ 1164  cd /etc/sudoers
+ 1165  cd /etc/
+ 1166  ls -ltr | grep sudo
+ 1167  cd sudoers
+ 1168  cat sudoers
+ 1169  sudo su -
+ 1170  cd /etc/sudoers.d/
+ 1171  ls 
+ 1172  cd ..
+ 1173  cd /etc/sudoers
+ 1174  cat /etc/sudoers
+ 1175  sudo cat /etc/sudoers
+ 1176  cat /etc/sudoers
+ 1177  cd /hom
+ 1178  cd /home/vinod
+ 1179  ls
+ 1180  cd Ansible_Practice/
+ 1181  cd Day02/
+ 1182  ls -ltr
+ 1183  ansible-galaxy role init test
+ 1184  ls -ltr
+ 1185  cd test/
+ 1186  ls -ltr
+ 1187  cd handlers/
+ 1188  ls -ltr
+ 1189  cd ..
+ 1190  ls -ltr
+ 1191  cd ..
+ 1192  cd tesks
+ 1193  ls tasks/
+ 1194  ls -ltr
+ 1195  cd tasks/
+ 1196  ls -ltr
+ 1197  cat main.yml 
+ 1198  sudo su -
+ 1199  cd ..
+ 1200  ls
+ 1201  cd AWS_Terraform/
+ 1202  ls
+ 1203  cd Ec2Instances/
+ 1204  clear
+ 1205  tf output
+ 1206  alias tf=terraform
+ 1207  tf output
+ 1208  tf destroy
+ 1209  tf plan
+ 1210  tf apply -auto-approve
+ 1211  cd ..
+ 1212  git add .
+ 1213  git commit "Ec2 instances for ansible"
+ 1214  git commit
+ 1215  git push https://github.com/VinodM5619/Terraform_AWS.git --force
+ 1216  cd Ec2Instances/
+ 1217  tf destroy
+ 1218  tf apply
+ 1219  tf destroy
+ 1220  clear
+ 1221  ls 
+ 1222  ls -ltr
+ 1223  tf plan
+ 1224  tf apply
+ 1225  tf destroy
+ 1226  clear
+ 1227  ssh ubuntu@100.53.67.236
+ 1228  ssh ubuntu@13.222.18.95
+ 1229  clear
+ 1230  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@18.234.206.117
+ 1231  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@35.153.202.100
+ 1232  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@35.153.202.100'
+ 1233  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@54.89.2.4
+ 1234  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@54.89.2.4'
+ 1235  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@54.146.60.10
+ 1236  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@54.146.60.10'
+ 1237  ssh ubuntu@35.153.202.100
+ 1238  ssh ubuntu54.89.2.4
+ 1239  ssh ubuntu@54.89.2.4
+ 1240  ssh ubuntu@54.146.60.10
+ 1241  ls
+ 1242  cd Day02
+ 1243  ls
+ 1244  vi inventory.ini 
+ 1245  ansible -i inventory.ini -m ping all
+ 1246  ansible -i inventory.ini -m shell -a "apt install openjdk" all
+ 1247  ansible -i inventory.ini -m ping ubuntu@54.146.60.10
+ 1248  ansible -i inventory.ini -m ping all
+ 1249  ansible -i inventory.ini -m ping dbserver
+ 1250  ansible -i inventory.ini -m ping app
+ 1251  ansible all -m ansible.builtin.user -a "name=foo password=vinod"
+ 1252  ansible -i inventory.ini -m ansible.builtin.user -a "name=foo password=vinod"
+ 1253  ansible -i inventory.ini -m ansible.builtin.user -a "name=foo password=vinod" all
+ 1254  ansible app -m ansible.builtin.service -a "name=httpd state=started"
+ 1255  ansible -i inventory.ini -m ansible.builtin.service -a "name=httpd state=started" app
+ 1256  ansible -i inventory.ini -m shell -a "sudo ls /etc/" dbserver
+ 1257  ansible -i inventory.ini -m copy -a "content=vinod dest=/root/vinod.txt" dbserver
+ 1258  ansible -i inventory.ini -m copy -a "content=vinod dest=sudo /root/vinod.txt" dbserver
+ 1259  ansible -i inventory.ini -m shell -a "sudo cat "vinod">/root/vinod.txt" dbserver
+ 1260  git add .
+ 1261  git commit 
+ 1262  history
+ 1263  history > inventory_ping.txt
+ 1264  git add .
+ 1265  git commit
+ 1266  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1267  cd ..
+ 1268  cd Day03/
+ 1269  ls
+ 1270  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@54.224.242.13
+ 1271  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@54.224.242.13'
+ 1272  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@100.30.234.49
+ 1273  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@100.30.234.49'
+ 1274  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@3.89.197.64
+ 1275  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@3.89.197.64'
+ 1276  clear
+ 1277  ansible -i inventory.ini -m ping all
+ 1278  ansible-playbook -i inventory.ini first-playbook.yaml 
+ 1279  ssh ubuntu@54.224.242.13
+ 1280  ansible-playbook -i inventory.ini first-playbook.yaml 
+ 1281  ssh ubuntu@3.89.197.64
+ 1282  ansible-playbook -i inventory.ini first-playbook.yaml 
+ 1283  ansible-lint first-playbook.yaml 
+ 1284  ansible-playbook --check first-playbook.yaml 
+ 1285  ansible-playbook --check -i inventory.ini first-playbook.yaml 
+ 1286  ansible-playbook --check -i inventory.ini first-playbook.yaml --verbose
+ 1287  git add .
+ 1288  git commit 
+ 1289  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1290  ansible-galaxy -h
+ 1291  ansible-galaxy role -h
+ 1292  ls ~/.ansible/roles
+ 1293  which roles
+ 1294  ansible-galaxy role install bsmeding.swag_docker
+ 1295  ls
+ 1296  which roles
+ 1297  cd /home/vinod/.ansible/roles/
+ 1298  ls
+ 1299  ls bsmeding.swag_docker/
+ 1300  ls -ltr
+ 1301  cd bsmeding.swag_docker/
+ 1302  ls -ltr
+ 1303  cd /home/vinod/
+ 1304  ls
+ 1305  cd Ansible_Practice/
+ 1306  mkdir Day04
+ 1307  s
+ 1308  ls
+ 1309  mkdir Day01
+ 1310  cp install_ansible.txt ./Day01/
+ 1311  ls
+ 1312  mv Passwordlessauth.txt ./Day01/
+ 1313  mv install_ansible.txt ./Day01/
+ 1314  git add .
+ 1315  git commit -am 'Day01 adds'
+ 1316  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1317  cd Day04
+ 1318  ls
+ 1319  ansible-galaxy role init httpds 
+ 1320  ls -ltr
+ 1321  cd httpds/
+ 1322  ls 
+ 1323  ls -ltr
+ 1324  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@34.207.106.145
+ 1325  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@34.207.106.145'
+ 1326  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@98.91.250.129
+ 1327  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@98.91.250.129'
+ 1328  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@3.89.61.178
+ 1329  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@3.89.61.178'
+ 1330  cd ..
+ 1331  ansible-playbook -i inventory.ini first-playbook.yaml
+ 1332  history
+ 1333  history > day04_cmds.txt
+ 1334  git add .
+ 1335  git commit -am "roles"
+ 1336  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1337  clear
+ 1338  cd ..
+ 1339  cd Day06/
+ 1340  clear
+ 1341  ls -ltr
+ 1342  clar
+ 1343  clear
+ 1344  pip install boto3
+ 1345  ansible-galaxy collection install amazon.aws
+ 1346  ansible -version
+ 1347  ansible --version
+ 1348  cd /home/vinod/
+ 1349  ls
+ 1350  ls -ltr
+ 1351  cd .ansible/
+ 1352  pip install --upgrade ansible
+ 1353  ansible --version
+ 1354  ansible -version
+ 1355  ansible --version
+ 1356  cd ..
+ 1357  ls
+ 1358  cd Ansible_Practice/
+ 1359  cd Day06/
+ 1360  ls -ltr
+ 1361  which ansible
+ 1362  ansible --version
+ 1363  pip show ansible
+ 1364  ansible --version
+ 1365  pip show ansible
+ 1366  pip uninstall ansible ansible-core -y
+ 1367  sudo pip uninstall ansible ansible-core -y
+ 1368  pip show ansible
+ 1369  pip install  ansible
+ 1370  pip show ansible
+ 1371  ansible-galaxy collection install amazon.aws
+ 1372  which ansible
+ 1373  ansible --version
+ 1374  pip show ansible
+ 1375  export PATH=$HOME/.local/lib:$PATH
+ 1376  which ansible
+ 1377  $PATH
+ 1378  export PATH=/home/vinod/.local/lib/python3.10/site-packages:$PATH
+ 1379  which ansible
+ 1380  export PATH=$PATH:/usr/local/bin
+ 1381  ansible --version
+ 1382  which ansible
+ 1383  sudo apt install ansible
+ 1384  sudo apt install ansible-core 
+ 1385  which ansible
+ 1386  export PATH=$PATH:/usr/local/bin
+ 1387  sudo yum install -y python3 python3-pip
+ 1388  sudo apt-get update -y
+ 1389  sudo apt-get install -y python3 python3-pip
+ 1390  ansible --version
+ 1391  which version
+ 1392  sudo rm /usr/local/bin/ansible
+ 1393  which ansible
+ 1394  sudo rm /usr//bin/ansible
+ 1395  sudo rm /usr/bin/ansible
+ 1396  sudo rm /usr/local/bin/ansible
+ 1397  pip uninstall ansible ansible-core -y
+ 1398  pip install ansible==10.7.0
+ 1399  export PATH=$HOME/.local/bin:$PATH
+ 1400  ansible --version
+ 1401  ansible-galaxy collection install amazon.aws
+ 1402  clear
+ 1403  pip install boto3
+ 1404  ansible-galaxy collection install amazon.aws
+ 1405  openssl rand -base64 2048 > vault.pass
+ 1406  cd ec2/
+ 1407  ansible-galaxy role init ec2
+ 1408  ansible-vault create group_vars/all/pass.yml --vault-password-file vault.pass
+ 1409  ansible-vault create group_vars/all/pass.yml --vault-password-file ../vault.pass 
+ 1410  ansible-playbook -i inventory.ini ec2_create.yaml 
+ 1411  ansible-playbook -i inventory.ini ec2_create.yaml --vault-password-file ../vault.pass 
+ 1412  ansible-galaxy role init ec2-restart
+ 1413  ansible-galaxy role init ec2-terminate
+ 1414  ansible-galaxy role init ec2-with-ebs
+ 1415  ansible-playbook -i inventory.ini ec2_restart.yaml --vault-password-file ../vault.pass 
+ 1416  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1417  ansible-galaxy role init remove-ebs
+ 1418  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1419  ansible-galaxy role init ec2-with-keypair-count2
+ 1420  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1421  ssh ubuntu@44.197.216.224
+ 1422  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1423  ssh ubuntu@44.197.216.224
+ 1424  ssh -i ~/.ssh/managed_instance.pem ubuntu@44.197.216.224
+ 1425  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@44.197.216.224
+ 1426  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@44.197.216.224'
+ 1427  ls ~/.ssh
+ 1428  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1429  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@44.197.178.185
+ 1430  ssh ubuntu@44.197.178.185
+ 1431  ssh -i ~/.ssh/managed_instance.pem ubuntu@44.197.178.185
+ 1432  ssh ubuntu@44.197.178.185
+ 1433  ssh-add ~/.ssh/managed_instance.pem
+ 1434  history
+ 1435  cd ..
+ 1436  git add .
+ 1437  git commit -am "ec2 module practice"
+ 1438  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1439  history > day6_cmds.txt
+ 1440  git add .
+ 1441  git commit -am "history"
+ 1442  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1443  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1444  cd ec2
+ 1445  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1446  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass -e type=t3.micro
+ 1447  cd ..
+ 1448  git add .
+ 1449  git commit -am "added variable"
+ 1450  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1451  ls -ltr
+ 1452  history > day6_cmds.txt 
+ 1453  cat day6_cmds.txt 
+ 1454  git add .
+ 1455  git commit -am "updated"
+ 1456  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1457  cd ..
+ 1458  cp ./Day06 ./Day07/
+ 1459  cp ./Day06/ ./Day07/
+ 1460  cp -r ./Day06/ ./Day07/
+ 1461  ls -ltr
+ 1462  cd Day07/
+ 1463  ls -ltr
+ 1464  ls Day06
+ 1465  mv ./Day06/ Day07
+ 1466  ls -ltr
+ 1467  mv ./Day07 .
+ 1468  mv ./Day07 ./
+ 1469  clear
+ 1470  ls 
+ 1471  cd Day07
+ 1472  ls
+ 1473  cd ..
+ 1474  mv ./Day07/ .
+ 1475  cd ..
+ 1476  mv ./Day7/Day07/ ./Day7/
+ 1477  mv ./Day7/Day07/ ./New/
+ 1478  cd Day07/
+ 1479  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass -e 
+ 1480  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1481  cd ec2/
+ 1482  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1483  ansible-playbook -i inventory.ini ec2-stop.yaml --vault-password-file ../vault.pass 
+ 1484  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@18.207.105.171
+ 1485  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@18.207.105.171'
+ 1486  ansible-playbook -i inventory.ini ec2-stop.yaml --vault-password-file ../vault.pass 
+ 1487  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@98.92.142.200
+ 1488  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@98.92.142.200'
+ 1489  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@98.92.191.202
+ 1490  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@98.92.191.202'
+ 1491  ansible-playbook -i inventory.ini ec2-stop.yaml --vault-password-file ../vault.pass 
+ 1492  clear
+ 1493  cd ..
+ 1494  git add .
+ 1495  history > day7_cmds.txt
+ 1496  git add .
+ 1497  git commit -am "day07"
+ 1498  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1499  clear
+ 1500  git add .
+ 1501  git commit 
+ 1502  git branch
+ 1503  cd ..
+ 1504  \cd Day08/
+ 1505  clear
+ 1506  cd ..
+ 1507  cd Day07/
+ 1508  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1509  cd ec2/
+ 1510  ansible-playbook -i inventory.ini ec2.yaml --vault-password-file ../vault.pass 
+ 1511  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@100.53.67.236
+ 1512  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@100.53.67.236'
+ 1513  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@44.201.34.101
+ 1514  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@13.222.18.95
+ 1515  cd ..
+ 1516  cd Day08/
+ 1517  ls
+ 1518  ansible-playbook -i inventory.ini error_handling.yaml all
+ 1519  ansible-playbook -i inventory.ini error_handling.yaml 
+ 1520  cd ..
+ 1521  git add .
+ 1522  git commit -am "error handling"
+ 1523  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1524  git remove -v
+ 1525  git remote -v
+ 1526  ls ~/.ssh
+ 1527  cd ~/.ssh
+ 1528  cat id_rsa
+ 1529  cat id_rsa.pub 
+ 1530  cd /home
+ 1531  cd vinod
+ 1532  ls
+ 1533  cd Ansible_Practice/
+ 1534  ls
+ 1535  cd Day08/
+ 1536  clear
+ 1537  git remote -v
+ 1538  git push origin -force
+ 1539  git push origin --force
+ 1540  git push origin main --force
+ 1541  git remote -v
+ 1542  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1543  git status
+ 1544  ssh -T git@github.com
+ 1545  git remote set-url origin git@github.com:VinodM5619/Ansible_Practice.git
+ 1546  git push origin main
+ 1547  history > day8_cmds.txt
+ 1548  ls
+ 1549  git add .
+ 1550  git commit -am "history.txt"
+ 1551  git push origin main
+ 1552  ssh -T git@github.com
+ 1553  clear
+ 1554  cd /home/vinod
+ 1555  ls
+ 1556  ls -ltr
+ 1557  rm vinod-aws-keypair.pem
+ 1558  ls -ltr
+ 1559  rm vinod-aws-keypair.pem\:Zone.Identifier 
+ 1560  ls -ltr
+ 1561  pwd
+ 1562  cd Ansible_Practice/
+ 1563  ls -ltr
+ 1564  clear
+ 1565  cat install_ansible.txt 
+ 1566  clear
+ 1567  ansible --version
+ 1568  which ansible
+ 1569  ls -ltr /usr/local/bin/ansible
+ 1570  ls -ltr /usr/local/bin/
+ 1571  hostnamectl
+ 1572  ls /mnc/c/users/downloads
+ 1573  ls /mnc/c/users/vinod morusu/downloads
+ 1574  cat /mnt/c/Users/Vinod Morusu/Downloads/dbo.prcEXT765_ALTER_20260116
+ 1575  cat /mnt/c/Users/Vinod Morusu/Downloads/test.txt
+ 1576  cat "/mnt/c/Users/Vinod Morusu/Downloads/test.txt"
+ 1577  cp "/mnt/c/Users/Vinod Morusu/Downloads/test.txt" .
+ 1578  ls
+ 1579  ls -ltr
+ 1580  cat test.txt 
+ 1581  vi test.txt 
+ 1582  rm test.txt 
+ 1583  ls -ltr
+ 1584  ssh-copy-id -f "-o IdentityFile /mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" ubuntu@54.224.11.197
+ 1585  ssh-copy-id -i "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" ubuntu@54.224.11.197
+ 1586  ssh-keygen -y -f "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" > ~/.ssh/aws_key.pub
+ 1587  ls -ltr '/mnt/c/Users/Vinod Morusu/Downloads/'
+ 1588  chown 600 '/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem' 
+ 1589  sudo chown 600 '/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem'
+ 1590  ls -ltr '/mnt/c/Users/Vinod Morusu/Downloads/'
+ 1591  chmod 600 "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem"
+ 1592  ssh-copy-id -i ~/.ssh/aws_key.pub ubuntu@54.224.11.197
+ 1593  ssh-keygen -y -f "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" > ~/.ssh/aws_key.pub
+ 1594  chmod 400 "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem"
+ 1595  ssh-keygen -y -f "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" > ~/.ssh/aws_key.pub
+ 1596  cp "/mnt/c/Users/Vinod Morusu/Downloads/managed instance key pair.pem" ~/.ssh/managed_instance.pem
+ 1597  chmod 600 ~/.ssh/managed_instance.pem
+ 1598  ssh-keygen -y -f "~/.ssh/managed_instance.pem" > ~/.ssh/aws_key.pub
+ 1599  ls ~/.ssh/managed_instance.pem 
+ 1600  ssh-keygen -y -f /home/vinod/.ssh/managed_instance.pem > ~/.ssh/managed_instance.pub
+ 1601  sh-copy-id -i ~/.ssh/aws_key.pub ubuntu@54.224.11.197
+ 1602  sh-copy-id -i ~/.ssh/managed_instance.pub ubuntu@54.224.11.197
+ 1603  ssh-copy-id -i ~/.ssh/managed_instance.pub ubuntu@54.224.11.197
+ 1604  ssh-copy-id -i -f  ~/.ssh/managed_instance.pub ubuntu@54.224.11.197
+ 1605  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1606  chown 600 ~/.ssh/managed_instance.pub
+ 1607  sudo chown 600 ~/.ssh/managed_instance.pub
+ 1608  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1609  cat /home/vinod/.ssh/managed_instance.pub
+ 1610  sudo chown 700 ~/.ssh/managed_instance.pub
+ 1611  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1612  sudo chown 400 ~/.ssh/managed_instance.pub
+ 1613  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1614  ls /home/vinod/.ssh/
+ 1615  rm /home/vinod/.ssh/managed_instance.pub
+ 1616  ls /home/vinod/.ssh/
+ 1617  ssh-keygen -y -f ~/.ssh/managed_instance.pem > ~/.ssh/managed_instance.pub
+ 1618  ls /home/vinod/.ssh/
+ 1619  ssh-copy-id -i ~/.ssh/managed_instance.pub ubuntu@54.224.11.197
+ 1620  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1621  ssh -i ~/.ssh/managed_instance.pem ubuntu@54.224.11.197
+ 1622  ssh -i ~/.ssh/managed_instance.pem ubuntu@98.81.210.124
+ 1623  chmod 600 ~/.ssh/managed_instance.pem
+ 1624  chmod 644 ~/.ssh/managed_instance.pub
+ 1625  ls ~/.ssh.
+ 1626  ls ~/.ssh
+ 1627  ls -ltr ~/.sh
+ 1628  ls -ltr ~/.ssh
+ 1629  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pub" ubuntu@54.224.11.197
+ 1630  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@54.224.11.197
+ 1631  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@54.224.11.197'
+ 1632  ssh 'ubuntu@54.224.11.197'
+ 1633  ssh-copy-id -f "-o IdentityFile ~/.ssh/managed_instance.pem" ubuntu@98.81.210.124
+ 1634  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@98.81.210.124'
+ 1635  ssh 'ubuntu@98.81.210.124'
+ 1636  history 
+ 1637  ssh -o ' IdentityFile ~/.ssh/managed_instance.pem' 'ubuntu@100.52.253.232'
+ 1638  history > Passwordlessauth.txt
+ 1639  ssh ubuntu@100.52.253.232
+ 1640  ssh-copy-id ubuntu@100.52.253.232
+ 1641  ssh-copy-id -f ubuntu@100.52.253.232
+ 1642  ssh 'ubuntu@100.52.253.232'
+ 1643  history
+ 1644  git add .
+ 1645  git commit 
+ 1646  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1647  which ansible
+ 1648  ls /etc/ansible
+ 1649  ls /usr/local/bin/ansible
+ 1650  which ansible
+ 1651  ansible -i inventory.ini -m ping all
+ 1652  pwd
+ 1653  cd .
+ 1654  ls
+ 1655  cd ..
+ 1656  pwd
+ 1657  ls
+ 1658  cd AWS_Terraform/
+ 1659  cd Ec2Instances/
+ 1660  tf init
+ 1661  alias tf=terraform
+ 1662  tf init
+ 1663  tf plan
+ 1664  tf apply
+ 1665  tf plan
+ 1666  tf apply -auto-approve
+ 1667  tf destroy
+ 1668  tf apply
+ 1669  git add .
+ 1670  git commit 
+ 1671  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1672  git status
+ 1673  ansible-vault
+ 1674  clear
+ 1675  mkdir Day09
+ 1676  cd Day09/
+ 1677  clear
+ 1678  ls
+ 1679  clear
+ 1680  aws s3 ls
+ 1681  cd ..
+ 1682  aws s3 ls
+ 1683  aws configure
+ 1684  pwd
+ 1685  whoami
+ 1686  clear
+ 1687  ansible --version
+ 1688  aws configure
+ 1689  cd ..
+ 1690  aws s3 ls
+ 1691  ls
+ 1692  cd AWS_Terraform/
+ 1693  ls
+ 1694  clear
+ 1695  ls -ltr
+ 1696  aws s3 ls
+ 1697  cd ..
+ 1698  cd Ansible_Practice/
+ 1699  clear
+ 1700  ls
+ 1701  ls -ltr
+ 1702  ansible
+ 1703  clear
+ 1704  aws s3 ls
+ 1705  aws --version
+ 1706  pip install --upgrade awscli botocore
+ 1707  sudo apt remove awscli
+ 1708  pip install awscli
+ 1709  curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+ 1710  unzip awscliv2.zip
+ 1711  sudo ./aws/install
+ 1712  aws --version
+ 1713  cd aws
+ 1714  aws --version
+ 1715  aws s3 ls
+ 1716  cd ..
+ 1717  ls 
+ 1718  aws s3 ls
+ 1719  unzip awscliv2.zip
+ 1720  sudo ./aws/install
+ 1721  sudo ./aws/install 
+ 1722  cd /usr/local/aws-cli/v2/current
+ 1723  aws --version
+ 1724  export PATH=$PATH:/usr/local/bin
+ 1725  export PATH=$PATH:/usr/local/aws-cli/v2/current
+ 1726  pwd
+ 1727  cd /home/vinod
+ 1728  ls
+ 1729  cd AWS_Terraform/
+ 1730  ls
+ 1731  aws --version
+ 1732  aws s3 ls
+ 1733  clear
+ 1734  sudo ps -ef | grep boto3
+ 1735  sudo ps -ef | grep pip
+ 1736  pip install boto3
+ 1737  ansible-galaxy collection install amazon.aws
+ 1738  clear
+ 1739  cd Day09
+ 1740  cd .. 
+ 1741  cd Ansible_Practice/
+ 1742  cd Day09/
+ 1743  clear
+ 1744  ansible-playbook s3_versioning.yaml 
+ 1745  cd ..
+ 1746  git add .
+ 1747  git status
+ 1748  git reset
+ 1749  git status
+ 1750  git add Day09
+ 1751  git status
+ 1752  git commit -am "s3 versioning"
+ 1753  git push https://github.com/VinodM5619/Ansible_Practice.git --force
+ 1754  pwd
+ 1755  cd Docker
+ 1756  ls
+ 1757  git add .
+ 1758  git commit 
+ 1759  git rebase
+ 1760  cd ..
+ 1761  git add ./Docker/
+ 1762  git commit 
+ 1763  git status
+ 1764  git log
+ 1765  cd Docker/
+ 1766  git init
+ 1767  git remote add origin https://github.com/VinodM5619/Docker.git
+ 1768  git branch -M main
+ 1769  git push -u origin main
+ 1770  git chceckout -b newbranch
+ 1771  git commit -m Docker
+ 1772  git add .
+ 1773  git commit -m testing
+ 1774  git push https://github.com/VinodM5619/Docker.git -force
+ 1775  git push https://github.com/VinodM5619/Docker.git --force
+ 1776  clear
+ 1777  git add .
+ 1778  git commit -m deleted
+ 1779  git push https://github.com/VinodM5619/Docker.git --force
+ 1780  systemctl status docker
+ 1781  docker run hello-world
+ 1782  sudo systemctl status docker
+ 1783  clear
+ 1784  git clone https://github.com/iam-veeramalla/Docker-Zero-to-Hero
+ 1785  ls
+ 1786  ls -ltr
+ 1787  tree
+ 1788  sudo apt install tree
+ 1789  tree
+ 1790  cd Docker-Zero-to-Hero/
+ 1791  ls
+ 1792  cd examples/
+ 1793  ls 
+ 1794  cd first-docker-file/
+ 1795  ls
+ 1796  cd ../..
+ 1797  cd ..
+ 1798  ls
+ 1799  git add .
+ 1800  git commit 
+ 1801  git push https://github.com/VinodM5619/Docker.git --force
+ 1802  rm Docker-Zero-to-Hero/
+ 1803  rm -rf Docker-Zero-to-Hero/
+ 1804  cd ..
+ 1805  git clone https://github.com/iam-veeramalla/Docker-Zero-to-Hero
+ 1806  pwd
+ 1807  ls
+ 1808  cd Docker
+ 1809  git add .
+ 1810  git commit -am 'added from another repo'
+ 1811  git push https://github.com/VinodM5619/Docker.git --force
+ 1812  docker run hello-world
+ 1813  cd examples/
+ 1814  ls
+ 1815  docker run first-docker-file
+ 1816  cd first-docker-file/
+ 1817  clear
+ 1818  docker build -t vinodm1992/my-first-docker-image:latest
+ 1819  docker login
+ 1820  docker login -u
+ 1821  docker login
+ 1822  docker build -t vinodm1992/my-first-docker-image:latest
+ 1823  ls
+ 1824  docker build
+ 1825  docker build -t
+ 1826  docker build -t vinodm1992/my-first-image:latest
+ 1827  docker buildx -t vinodm1992/my-first-image:latest
+ 1828  docker build --help
+ 1829  docker build 
+ 1830  docker build -t latest
+ 1831  docker build -t vinodm1992/my-first-docker-image:latest .
+ 1832  docker images
+ 1833  docker run -it 48f25e46de32
+ 1834  docker login
+ 1835  docker push 48f25e46de32
+ 1836  docker push vinodm1992/my-first-docker-image:latest
+ 1837  docker pull vinodm1992/my-first-docker-image:fromhub
+ 1838  docker pull vinodm1992/my-first-docker-image:latest
+ 1839  docker images
+ 1840  docker pull postgres:15.15-bookworm
+ 1841  docker images
+ 1842  docker run postgres:15.15-bookworm
+ 1843  docker run postgres:15.15-bookworm postgres
+ 1844  docker run --name some-postgres -e POSTGRES_PASSWORD=vinod -d postgres
+ 1845  docker images
+ 1846  systemctl status postgres
+ 1847  sudo systemctl status postgres
+ 1848  sudo ps | grep 'postgres'
+ 1849  docker run postgre:latest
+ 1850  docker run --name some-postgres -e POSTGRES_PASSWORD=vinod -d postgres
+ 1851  docker containers
+ 1852  docker container
+ 1853  docker container ls
+ 1854  docker container stop 
+ 1855  docker container stop  
+ 1856  docker container stop  f8395b265dda
+ 1857  docker container ls
+ 1858  docker images
+ 1859  docker run hello-world:latest
+ 1860  docker containers ls
+ 1861  docker container ls
+ 1862  docker run ubuntu:latest
+ 1863  docker container ls
+ 1864  docker run postgres:latest
+ 1865  docker run --name some-postgres -e POSTGRES_PASSWORD=vinod -d postgres
+ 1866  docker container ls
+ 1867  docker container --help
+ 1868  docker container ls
+ 1869  docker container start  f8395b265dda
+ 1870  docker container ls
+ 1871  docker container stop f8395b265dda
+ 1872  docker container ls
+ 1873  docker ps -a
+ 1874  docker ps -q -f "status=exited"
+ 1875  docker rm $(docker ps -q -f "status=exited")
+ 1876  dockerk ps -a
+ 1877  docker ps -a
+ 1878  docker container ls
+ 1879  history
+ 1880  cd ..
+ 1881  history > day1_cmds.txt
+ 1882  git add .
+ 1883  git show
+ 1884  ls
+ 1885  git commit -am "practice"
+ 1886  git push https://github.com/VinodM5619/Docker.git --force
+ 1887  ls
+ 1888  clear
+ 1889  systemctl status docker
+ 1890  clear
+ 1891  ls
+ 1892  cd examples/
+ 1893  ls
+ 1894  cd python-web-app/
+ 1895  ls
+ 1896  docker build .
+ 1897  ls
+ 1898  cat req
+ 1899  cat requirements.txt 
+ 1900  cat dock
+ 1901  cat Dockerfile 
+ 1902  docker images
+ 1903  docker run -it e6dd9d81e2ae
+ 1904  docker run -p 8000:8000 -it e6dd9d81e2ae
+ 1905  ls
+ 1906  cd devops/
+ 1907  ls
+ 1908  cat manage.py 
+ 1909  ls
+ 1910  cd devops/
+ 1911  ls
+ 1912  cat settings.py 
+ 1913  cd ..
+ 1914  cd..
+ 1915  cd ..
+ 1916  ls
+ 1917  docker images
+ 1918  docker run -p 8000:8000 -it e6dd9d81e2ae
+ 1919  ipconfig
+ 1920  uname
+ 1921  systemctl
+ 1922  ls
+ 1923  cat Doock
+ 1924  cat Dockerfile 
+ 1925  vi Dockerfile 
+ 1926  docker build .
+ 1927  docker images
+ 1928  ipconfig 
+ 1929  docker run -p 8000:8000 -it 2abac7c86a3a
+ 1930  vi Dockerfile 
+ 1931  docker imagaes --help
+ 1932  docker images
+ 1933  docker images kill e6dd9d81e2ae
+ 1934  docker images rmi e6dd9d81e2ae
+ 1935  docker rmi e6dd9d81e2ae
+ 1936  docker container
+ 1937  docker container list
+ 1938  docker container --help
+ 1939  docker container inspect
+ 1940  docker ps -a
+ 1941  docker rm 107ea2c4ae6f
+ 1942  docker rm 1141d689dc2a
+ 1943  docker rm 59421fa35c89
+ 1944  docker rm 0a184655252c
+ 1945  docker images
+ 1946  docker rmi e6dd9d81e2ae
+ 1947  docker rmi 2abac7c86a3a
+ 1948  docker build .
+ 1949  docker images
+ 1950  docker run -p 8000:8000 -it 0182c4ccd9d3
+ 1951  curl http://0.0.0.0:8000/
+ 1952  cd ..
+ 1953  ls
+ 1954  cd ..
+ 1955  ls
+ 1956  history 
+ 1957  history > day2_cmds.txt
+ 1958  git add .
+ 1959  git commit -am "day2"
+ 1960  git push https://github.com/VinodM5619/Docker.git --force
+ 1961  ls
+ 1962  cd examples/
+ 1963  ls
+ 1964  cd golang-multi-stage-docker-build/
+ 1965  ls
+ 1966  go run calculator.go 
+ 1967  golang-go calculator.go 
+ 1968  ls
+ 1969  docker build -t simplecalc
+ 1970  docker build -t simplecalc .
+ 1971  docker images
+ 1972  ls
+ 1973  cat Dockerfile 
+ 1974  vi Dockerfile 
+ 1975  docker build -t simplecalwithoutmultistage .
+ 1976  docker images | head -5
+ 1977  go run calculator.go 
+ 1978  golang-go calculator.go 
+ 1979  calc.exe 
+ 1980  cd ...
+ 1981  cd ..
+ 1982  history
+ 1983  history > Day3_multistagebuild.txt
+ 1984  git add .
+ 1985  git commit -m 'multistage_build.txt'
+ 1986  git push https://github.com/VinodM5619/Docker.git --force
+ 1987  clear
+ 1988  docker volume ls
+ 1989  docker volume vinod
+ 1990  docker volume create vinod
+ 1991  docker volume ls
+ 1992  docker volume ls vinod
+ 1993  docker volume inspect vinod
+ 1994  ls /var/lib/docker/
+ 1995  docker volume rm vinod
+ 1996  docker volume ls
+ 1997  clear
+ 1998  pwd
+ 1999  ls
+ 2000  cd Docker
+ 2001  clear
+ 2002  ls
+ 2003  git status
+ 2004  cd ..
+ 2005  mkdir k8s
+ 2006  ls
+ 2007  cd k8s
+ 2008  ls
+ 2009  clear
+ 2010  git status
+ 2011  cd ..
+ 2012  ls -ltr
+ 2013  cd k8s
+ 2014  git status
+ 2015  cd ..
+ 2016  cd K8s
+ 2017  git init
+ 2018  git commit -m "first commit"
+ 2019  git branch -M main
+ 2020  git remote add origin https://github.com/VinodM5619/K8s.git
+ 2021  git push -u origin main
+ 2022  git push https://github.com/VinodM5619/K8s.git --force
+ 2023  git status
+ 2024  git commit -m 'readme'
+ 2025  git commit -am 'readme'
+ 2026  git add .
+ 2027  git commit -am 'readme'
+ 2028  git push https://github.com/VinodM5619/K8s.git --force
+ 2029  clear
+ 2030  curl -LO https://github.com/kubernetes/minikube/releases/latest/download/minikube-linux-amd64
+ 2031  sudo install minikube-linux-amd64 /usr/local/bin/minikube && rm minikube-linux-amd64
+ 2032  minikube start
+ 2033  minikube kubectl -- get pods -A
+ 2034  kubectl get po -A
+ 2035  curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+ 2036  curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
+ 2037  echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check
+ 2038  sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
+ 2039  kubectl version --client
+ 2040  kubectl version --client --output=yaml
+ 2041  kubectl get po -A
+ 2042  history
+ 2043  history > minicube_install.txt
+ 2044  git add .
+ 2045  git commit -am 'minicube'
+ 2046  git push https://github.com/VinodM5619/K8s.git --force
+ 2047  clear
+ 2048  kubectl get pods
+ 2049  kubectl get nodes
+ 2050  minicube start --memory=4096 --driver=hyperkit
+ 2051  minikube start --memory=4096 --driver=hyperkit
+ 2052  minikube delete
+ 2053  minikube start --memory=4096 --driver=hyperkit
+ 2054  minikube start
+ 2055  kubectl get nodes
+ 2056  clear
+ 2057  vi pod.yaml
+ 2058  kubectl create -f pod.yaml
+ 2059  kubectl get pods
+ 2060  kubectl get pods -o wide
+ 2061  minikube ssh
+ 2062  kubectl get nodes
+ 2063  kubectl get pods
+ 2064  kubectl logs nginx
+ 2065  kubectl describe pod nginx
+ 2066  kubectl logs nginx
+ 2067  minikube ssh
+ 2068  history
+ 2069  history > kubectl-pods.txt
